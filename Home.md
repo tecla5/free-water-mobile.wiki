@@ -1,5 +1,10 @@
 Welcome to the free-water wiki!
 
+## pre installed
+nvm 
+
+npm install -g bower
+npm install -g json-server
 
 ## Install
 
