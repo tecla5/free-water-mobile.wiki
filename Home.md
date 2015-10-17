@@ -23,8 +23,10 @@ sudo apt-get install oracle-java8-installer
 ```sh
 sudo mv android-sdk_r24.4-linux.tgz /opt/
 cd /opt  && sudo tar -xvzf android-sdk_r24.4-linux.tgz && sudo rm android-sdk_r24.4-linux.tgz
-ls android-sdk-linux
 
+cd
+echo 'export ANDROID_HOME=/opt/android-sdk-linux' >> .bashrc
+echo 'export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools' >> .bashrc
 
 sudo dpkg --add-architecture i386
 sudo apt-get update
@@ -32,7 +34,6 @@ sudo apt-get install libncurses5:i386 libstdc++6:i386 zlib1g:i386
 
 ```
 
-'ANDROID_HOME'
 
 
 sudo update-alternatives --config java
