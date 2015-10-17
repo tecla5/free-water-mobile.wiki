@@ -1,11 +1,14 @@
 Welcome to the free-water wiki!
 
 ## pre installed
-nvm 
+nvm
 
 > npm install -g bower
 
 > npm install -g json-server
+
+> npm install -g cordova
+
 
 ## Install
 
