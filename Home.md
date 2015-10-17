@@ -20,10 +20,14 @@ nvm
 
 > cordova platform add android
 
-##Run
+## Run
 
 > json-server --watch db.json
 
-> Browser: cordova run browser / cordova run browser --target firefox
+### Browser: 
 
-> Android: cordova run android
+> cordova run browser  [--target firefox]
+
+### Android: 
+
+> cordova run android
