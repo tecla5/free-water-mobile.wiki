@@ -11,6 +11,8 @@ npm install -g cordova
 
 ### install android
 
+[download](http://developer.android.com/sdk/installing/index.html?pkg=tools)
+
 'ANDROID_HOME'
 
 ### install java
