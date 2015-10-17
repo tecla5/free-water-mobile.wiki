@@ -9,6 +9,12 @@ npm install -g json-server
 npm install -g cordova
 ```
 
+### install android
+
+'ANDROID_HOME'
+
+### install java
+
 
 ## Install
 
