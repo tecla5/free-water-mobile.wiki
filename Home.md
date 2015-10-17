@@ -24,6 +24,7 @@ sudo apt-get install oracle-java8-installer
 sudo mv android-sdk_r24.4-linux.tgz /opt/
 cd /opt  && sudo tar -xvzf android-sdk_r24.4-linux.tgz && sudo rm android-sdk_r24.4-linux.tgz
 sudo chown -R <user>:<user> android-sdk-linux
+# sudo chmod -R +r android-sdk-linux
 
 cd
 echo 'export ANDROID_HOME=/opt/android-sdk-linux' >> .bashrc
