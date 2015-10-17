@@ -9,24 +9,42 @@ npm install -g json-server
 npm install -g cordova
 ```
 
+### install java
+[command lines](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
+```sh
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+```
+
 ### install android
 
 [download](http://developer.android.com/sdk/installing/index.html?pkg=tools)
+```sh
+sudo mv android-sdk_r24.4-linux.tgz /opt/
+cd /opt  && sudo tar -xvzf android-sdk_r24.4-linux.tgz && sudo rm android-sdk_r24.4-linux.tgz
+ls android-sdk-linux
+
+
+sudo dpkg --add-architecture i386
+sudo apt-get update
+sudo apt-get install libncurses5:i386 libstdc++6:i386 zlib1g:i386
+
+```
 
 'ANDROID_HOME'
 
-### install java
 
+sudo update-alternatives --config java
 
 ## Install
 
-> cd www && bower install
-
-> npm install
-
-> cordova platform add browser
-
-> cordova platform add android
+```sh
+cd www && bower install && cd ..
+npm install
+cordova platform add browser
+cordova platform add android
+```
 
 ## Run
 
