@@ -9,7 +9,11 @@ nvm
 
 > npm install -g cordova
 
-install android sdk and export vars
+### install java
+
+
+
+### install android sdk and export vars
 
 ```sh 
 export ANDROID_SDK="/opt/software/android-sdk"
