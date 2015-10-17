@@ -36,7 +36,6 @@ sudo apt-get install libncurses5:i386 libstdc++6:i386 zlib1g:i386
 
 
 
-sudo update-alternatives --config java
 
 ## Install
 
