@@ -11,13 +11,13 @@ nvm
 
 install android sdk and export vars
 
-´´´sh 
+```sh 
 export ANDROID_SDK="/opt/software/android-sdk"
 export ANDROID_NDK="/opt/software/android-ndk"
 export ANDROID_HOME="$ANDROID_SDK"
 export ANDROID_PLATFORM_TOOLS="$ANDROID_SDK/platform-tools"
 export PATH="${PATH}:$ANDROID_HOME/tools:$ANDROID_PLATFORM_TOOLS"
-´´´
+```
 
 
 ## Install
