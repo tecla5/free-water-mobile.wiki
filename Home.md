@@ -16,8 +16,9 @@ sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ```
-
-### install android
+test:
+> java -version
+    java version "1.8.0_60"
 
 [download](http://developer.android.com/sdk/installing/index.html?pkg=tools)
 ```sh
