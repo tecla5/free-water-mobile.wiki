@@ -18,7 +18,10 @@ sudo apt-get install oracle-java8-installer
 ```
 test:
 > java -version
-    java version "1.8.0_60"
+>      java version "1.8.0_60"
+
+
+### install android
 
 [download](http://developer.android.com/sdk/installing/index.html?pkg=tools)
 ```sh
@@ -37,8 +40,10 @@ sudo apt-get install libncurses5:i386 libstdc++6:i386 zlib1g:i386
 
 ```
 
+test:
+> android
 
-
+> adv
 
 ## Install
 
