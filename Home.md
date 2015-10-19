@@ -54,14 +54,15 @@ cordova platform add browser
 cordova platform add android
 ```
 
-## Run
+## Run App
 
+### Run Server:
 > json-server --watch db.json
 
-### Browser: 
+### Run Client: 
 
+A) Browser:
 > cordova run browser  [--target firefox]
 
-### Android: 
-
+B) Android:
 > cordova run android
