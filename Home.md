@@ -64,5 +64,11 @@ cordova platform add android
 A) Browser:
 > cordova run browser  [--target firefox]
 
-B) Android:
+B) Android: connect a mobile with version ^4.3
 > cordova run android
+
+C) Emulate:
+> cordova emulate android
+
+
+
