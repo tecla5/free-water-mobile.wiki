@@ -45,9 +45,23 @@ sudo apt-get install libncurses5:i386 libstdc++6:i386 zlib1g:i386
 
 You will require:
 
-1. "SDK Platform" for android-22"
+1. "SDK Platform" for android-22
 2. "Android SDK Platform-tools (latest)
 3. "Android SDK Build-tools" (latest)
+
+#### emulator images (avds)
+
+
+> android avd
+
+You will require:
+
+1. Check to have Desired System Image (haved checked in android-22) running > android sdk
+2. Create an AVD.
+HINT: For a faster emulator, use an Intel System Image and install the HAXM device driver
+
+
+
 
 
 ## Install
