@@ -56,9 +56,10 @@ You will require:
 
 You will require:
 
-1. Check to have Desired System Image (haved checked in android-22) running > android sdk
+1. Check to have Desired System Image (haved checked in android-22) running > android sdk. 
+* HINT: For a faster emulator, use an Intel System Image and install the HAXM device driver
 2. Create an AVD.
-HINT: For a faster emulator, use an Intel System Image and install the HAXM device driver
+
 
 
 
