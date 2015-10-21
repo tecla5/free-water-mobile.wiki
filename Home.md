@@ -50,8 +50,6 @@ You will require:
 3. "Android SDK Build-tools" (latest)
 
 
-> adv
-
 ## Install
 
 ```sh
@@ -78,6 +76,11 @@ C) Emulate:
 > cordova emulate android
 
 
+
+#### Debugging:
+
+##### Android Debug Bridge
+> adb
 
 ---------
 ## Notes:
