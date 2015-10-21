@@ -40,8 +40,15 @@ sudo apt-get install libncurses5:i386 libstdc++6:i386 zlib1g:i386
 
 ```
 
-test:
+#### adding modules SDK manager
 > android
+
+You will require:
+
+1. "SDK Platform" for android-22"
+2. "Android SDK Platform-tools (latest)
+3. "Android SDK Build-tools" (latest)
+
 
 > adv
 
@@ -72,3 +79,10 @@ C) Emulate:
 
 
 
+---------
+## Notes:
+
+Minimum Android and SDK versions
+To gain native browser support for all of the web component APIs (HTML Imports, Custom elements, <template>, Shadow DOM), you need Chrome 36+. That’s why it’s important to target Android 5.0.1+ (SDK version 21), where Chrome 37.0.0.0 is the default WebView. Targeting pre-Android L means you’ll be need Polymer’s polyfills and won’t see the awesome performance benefits of native browser support.
+
+Note Polymer does work under Android 4.4.3+, but it will use the polyfills. KitKat ships with a Chromium-based WebView, but it is version 33.0.0.0.
