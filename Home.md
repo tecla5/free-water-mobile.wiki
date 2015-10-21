@@ -99,19 +99,19 @@ C) Emulate:
 
 ##### enable mobile as developer
 
-> adb devices
+> `adb devices`
 List of devices attached
 
 1. On mobile go to serial number and click multiple times, this show option developer on settings, then enable developer option. depuracion usb enable.
 
-> adb devices
-`List of devices attached`
-`1111111111111111	unauthorized`
+> `adb devices`
+List of devices attached
+1111111111111111	unauthorized
 
 2. On mobile go, enable conection USB camara(PTP) 
-> adb devices
-`List of devices attached`
-`4203188cccec4100	device`
+> `adb devices`
+List of devices attached
+4203188cccec4100	device
 
 
 ---------
