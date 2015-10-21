@@ -115,7 +115,7 @@ List of devices attached
 > `adb devices`
 
 List of devices attached
-4203188cccec4100	device
+1111111111111111	device
 
 
 ---------
