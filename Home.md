@@ -2,6 +2,8 @@ Welcome to the free-water wiki!
 
 ## pre installed
 nvm
+node v4.1.1
+
 
 ```sh
 npm install -g bower
@@ -68,8 +70,8 @@ You will require:
 ## Install
 
 ```sh
-cd www && bower install && cd ..
-npm install
+cd client && bower install && npm install && cd ..
+mkdir www
 cordova platform add browser
 cordova platform add android
 ```
