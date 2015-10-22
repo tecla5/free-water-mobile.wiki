@@ -86,7 +86,7 @@ cordova platform add android
 A) Browser:
 > cordova run browser  [--target firefox]
 
-[To tun with firefox](https://developer.mozilla.org/en-US/docs/Web/Web_Components#Enabling_Web_Components_in_Firefox)
+[To run with firefox](https://developer.mozilla.org/en-US/docs/Web/Web_Components#Enabling_Web_Components_in_Firefox)
 
 B) Android: connect a mobile with version ^4.4.3
 > cordova run android
