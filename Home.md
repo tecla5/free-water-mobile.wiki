@@ -1,7 +1,7 @@
 Welcome to the free-water wiki!
 
 ## pre installed
-nvm
+nvm  
 node v4.1.1
 
 
