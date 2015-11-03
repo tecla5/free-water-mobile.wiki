@@ -122,6 +122,10 @@ List of devices attached
 1111111111111111	device
 
 
+#### more
+[adb commands](http://developer.android.com/intl/es/tools/help/adb.html#commandsummary)
+
+
 ---------
 ## Notes:
 
