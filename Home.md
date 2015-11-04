@@ -74,6 +74,8 @@ cd client && bower install && npm install && cd ..
 mkdir www
 cordova platform add browser
 cordova platform add android
+
+cordova plugin add cordova-plugin-geolocation
 ```
 
 ## Run App
