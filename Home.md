@@ -11,6 +11,10 @@ npm install -g json-server
 npm install -g cordova
 ```
 
+`cordova --version`
+5.3.3
+
+
 ### install java
 [command lines](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
 ```sh
