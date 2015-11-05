@@ -82,6 +82,9 @@ cordova platform add android
 cordova plugin add cordova-plugin-geolocation
 ```
 
+# added by default cordova-plugin-whitelist
+
+
 ## Run App
 
 ### Run Server:
