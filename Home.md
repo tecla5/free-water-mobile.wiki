@@ -88,10 +88,10 @@ cordova plugin add cordova-plugin-geolocation
 ## Run App
 
 A) Browser (Develop mode):
-`cd client; gulp serve ; cd ..`
+> `cd client; gulp serve ; cd ..`
 
 B) Browser (Dist mode):
-`cd client; gulp serve:dist ; cd ..`
+> `cd client; gulp serve:dist ; cd ..`
 
 C) Browser(with cordova):
 > `cordova run browser`  [--target firefox]
@@ -134,8 +134,9 @@ List of devices attached
 #### more
 [adb commands](http://developer.android.com/intl/es/tools/help/adb.html#commandsummary)
 
-# set geo on emulator
+##### set geo on emulator
 `telnet localhost 5554`
+
 `geo fix 101.689453 3.074695`
 
 ---------
