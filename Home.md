@@ -87,22 +87,22 @@ cordova plugin add cordova-plugin-geolocation
 
 ## Run App
 
-### Run Server:
-> json-server --watch db.json
+A) Browser (Develop mode):
+`cd client; gulp serve ; cd ..`
 
-### Run Client: 
+B) Browser (Dist mode):
+`cd client; gulp serve:dist ; cd ..`
 
-A) Browser:
-> cordova run browser  [--target firefox]
+C) Browser(with cordova):
+> `cordova run browser`  [--target firefox]
 
 [To run with firefox](https://developer.mozilla.org/en-US/docs/Web/Web_Components#Enabling_Web_Components_in_Firefox)
 
-B) Android: connect a mobile with version ^4.4.3
-> cordova run android
+D) Android: connect a mobile with version ^4.4.3
+> `cordova run android`
 
-C) Emulate:
-> cordova emulate android
-
+E) Emulate:
+> `cordova emulate android` [&& adb logcat]
 
 
 #### Debugging:
@@ -134,6 +134,9 @@ List of devices attached
 #### more
 [adb commands](http://developer.android.com/intl/es/tools/help/adb.html#commandsummary)
 
+# set geo on emulator
+`telnet localhost 5554`
+`geo fix 101.689453 3.074695`
 
 ---------
 ## Notes:
